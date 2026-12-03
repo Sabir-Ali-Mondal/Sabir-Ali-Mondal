@@ -9,7 +9,7 @@
 
   <br />
 
-  > **Building modern web applications and intelligent, autonomous AI systems.**
+  > **Building modern web applications and intelligent AI systems.**
 
 </div>
 
@@ -17,143 +17,140 @@
 
 ## <span style="color:#5685FF;">About Me</span>
 
-I am a **4th-year Computer Science Engineering student** based in India, focused on two primary disciplines:
+I'm a **4th-year Computer Science Engineering student** from India, focused on two areas of software engineering:
 
-- **Full-Stack Development:** Architecting responsive interfaces, scalable backend systems, APIs, and real-time interactive digital experiences.
-- **Agentic AI Engineering:** Designing autonomous agents leveraging local LLMs, computer vision, speech synthesis/recognition, and deterministic tool execution.
-- **Engineering Philosophy:** Prioritizing lightweight, reproducible, and cost-efficient architectures that solve high-impact practical problems.
+- **Full-Stack Development:** Building complete web applications, backend systems, APIs and interactive digital experiences.
+- **Agentic AI Engineering:** Developing intelligent systems using LLMs, computer vision, speech technologies, tool integration and automation.
+
+I enjoy building practical, lightweight and cost-effective solutions that combine software engineering with AI.
 
 ---
 
-## <span style="color:#5685FF;">01.</span> Featured Full-Stack Projects
+## <span style="color:#5685FF;">01.</span> Full-Stack Development
+
+Building complete applications, from frontend interfaces to backend services and interactive experiences.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Sabir-Ali-Mondal/WBSL-Bridge">WBSL Bridge</a></h3>
-      <p>Bidirectional sign language communication platform for the Deaf community of West Bengal with continuous gesture recognition and Bengali speech/text conversion.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-        <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-      </p>
+      <h3><a href="https://github.com/Sabir-Ali-Mondal/WBSL-Bridge"><span style="color:#5685FF;">WBSL Bridge</span></a></h3>
+      <p>Bidirectional sign language communication system for the Deaf community of West Bengal.</p>
+      <ul>
+        <li>Continuous sign recognition</li>
+        <li>Bengali language generation</li>
+        <li>Speech and text integration</li>
+        <li>Integrated sign learning system</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Sabir-Ali-Mondal/Chemical-Reaction-Mechanism">ChemFlow</a></h3>
-      <p>Interactive chemistry mechanism visualizer combining AI-assisted parsing and interactive frontend graphics to render complex multi-step chemical reactions.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white" />
-        <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-      </p>
+      <h3><a href="https://github.com/Sabir-Ali-Mondal/Chemical-Reaction-Mechanism"><span style="color:#5685FF;">ChemFlow</span></a></h3>
+      <p>Interactive chemistry mechanism visualizer combining AI integration and frontend technologies to represent complex chemical reactions.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Sabir-Ali-Mondal/Video-Like">Video-Like</a></h3>
-      <p>Deterministic educational video generator that converts raw scripts into cinematic visual lessons with AI-driven animations. <strong>Runs entirely inside a single standalone HTML file.</strong></p>
-      <p>
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" />
-      </p>
+      <h3><a href="https://github.com/Sabir-Ali-Mondal/Video-Like"><span style="color:#5685FF;">Video-Like</span></a></h3>
+      <p>Deterministic educational video creator that transforms scripts into cinematic visual content using frontend technologies and AI-assisted generation.</p>
+      <p><strong style="color:#20BFA9;">Runs entirely inside a single HTML file.</strong></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Sabir-Ali-Mondal/website-esperanza2k26">Esperanza 2K26</a></h3>
-      <p>Official portal for Cooch Behar Government Engineering College's annual technical festival, supporting dynamic registrations and real-time scheduling.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
-        <img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-      </p>
+      <h3><a href="https://github.com/Sabir-Ali-Mondal/website-esperanza2k26"><span style="color:#5685FF;">Esperanza 2K26</span></a></h3>
+      <p>Official website for Cooch Behar Government Engineering College's annual technical extravaganza.</p>
+      <p><strong style="color:#5685FF;">Role:</strong> Main Development Contributor.</p>
     </td>
   </tr>
 </table>
 
 ---
 
-## <span style="color:#A879FF;">02.</span> Agentic AI & Autonomous Systems
+## <span style="color:#A879FF;">02.</span> Agentic AI Engineering
+
+Exploring intelligent agents, local LLMs, computer interaction and autonomous task execution.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Sabir-Ali-Mondal/SAM-ScreenParser">SAM ScreenParser</a></h3>
-      <p>Lightweight, CPU-friendly screen-to-JSON parser engineered for AI desktop automation agents. Extracts coordinate-aware UI hierarchies, OCR bounding boxes, and interactive elements.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Computer_Vision-5C3EE8?style=flat-square" />
-        <img src="https://img.shields.io/badge/OCR_Engine-2563EB?style=flat-square" />
-        <img src="https://img.shields.io/badge/JSON_Output-059669?style=flat-square" />
-      </p>
+      <h3><a href="https://github.com/Sabir-Ali-Mondal/SAM-ScreenParser"><span style="color:#A879FF;">SAM ScreenParser</span></a></h3>
+      <p>CPU-friendly screen-to-JSON parser for AI desktop agents.</p>
+      <ul>
+        <li>Screen understanding</li>
+        <li>OCR and UI semantics</li>
+        <li>Pixel-level coordinate extraction</li>
+        <li>Structured screen information</li>
+      </ul>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Sabir-Ali-Mondal/Agent-Sam">Agent-Sam</a></h3>
-      <p>Autonomous desktop agent powered by local LLMs that inspects the host screen state and executes native GUI workflows via interactive Telegram Bot commands.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Local_LLM-4F46E5?style=flat-square" />
-        <img src="https://img.shields.io/badge/GUI_Automation-D97706?style=flat-square" />
-        <img src="https://img.shields.io/badge/Telegram_API-26A5E4?style=flat-square&logo=telegram&logoColor=white" />
-      </p>
+      <h3><a href="https://github.com/Sabir-Ali-Mondal/Agent-Sam"><span style="color:#A879FF;">Agent-Sam</span></a></h3>
+      <p>Local LLM-powered desktop agent that understands screen content and automates GUI tasks through a Telegram bot.</p>
+      <p><strong style="color:#A879FF;">Status:</strong> Testing phase.</p>
     </td>
   </tr>
 </table>
 
 ---
 
-## <span style="color:#20BFA9;">03.</span> Technical Arsenal
+## <span style="color:#20BFA9;">03.</span> Technical Expertise
 
-#### Web & Full-Stack Engineering
+### <span style="color:#5685FF;">What I Know</span>
+Core technologies and languages I understand and use for building software.
+
+- **Frontend:** Next.js, React, Tailwind CSS, HTML, CSS, JavaScript
+- **Backend:** Python, Node.js
+- **Databases:** SQL, SQLite
+- **Languages:** Python, JavaScript, C, Java *(beginner level)*
+
 <p>
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" />
-</p>
-
-#### Databases & Core Languages
-<p>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" />
-  <img src="https://img.shields.io/badge/Java_(Foundational)-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java_(Beginner)-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
 </p>
 
-#### Agentic AI, LLMs & Automation
-<p>
-  <img src="https://img.shields.io/badge/Autonomous_Agents-6366F1?style=flat-square" />
-  <img src="https://img.shields.io/badge/Local_&_Cloud_Inference-4338CA?style=flat-square" />
-  <img src="https://img.shields.io/badge/Prompt_Engineering-312E81?style=flat-square" />
-  <img src="https://img.shields.io/badge/Tool_Integration-059669?style=flat-square" />
-  <img src="https://img.shields.io/badge/GUI_Automation-D97706?style=flat-square" />
-</p>
+---
 
-#### Computer Vision & Deep Learning
+### <span style="color:#A879FF;">Technologies I Have Worked With in Projects</span>
+Specialized tools, models, and architectures I have implemented in practical projects.
+
+- **3D & Web Graphics:** Three.js, WebGL
+- **LLM Applications:** LLM Integration, Local & Cloud Inference, Prompt Engineering
+- **AI Agents & Automation:** Agent Development, Decision Making, Tool Integration, GUI Automation
+- **Deep Learning & Computer Vision:** PyTorch, ONNX Runtime, BiLSTM, Temporal Attention, OpenCV, MediaPipe Holistic, Landmark Extraction, Vision Transformers, Facial Emotion Recognition, Screen Understanding, OCR
+- **Speech & Audio AI:** Automatic Speech Recognition (Bengali & English Transcription), Text-to-Speech (Bengali Voice Generation), Voice Activity Detection (VAD), Audio Segmentation, NumPy, SoundFile, Librosa, Tokenizers
+
 <p>
+  <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
-  <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white" />
+  <img src="https://img.shields.io/badge/MediaPipe_Holistic-0097A7?style=flat-square&logo=google&logoColor=white" />
   <img src="https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square" />
-  <img src="https://img.shields.io/badge/Vision_Transformers_(ViT)-8B5CF6?style=flat-square" />
+  <img src="https://img.shields.io/badge/Vision_Transformers-8B5CF6?style=flat-square" />
   <img src="https://img.shields.io/badge/BiLSTM_&_Attention-EC4899?style=flat-square" />
-  <img src="https://img.shields.io/badge/OCR_Semantics-0284C7?style=flat-square" />
-</p>
-
-#### Speech & Multimodal Audio AI
-<p>
+  <img src="https://img.shields.io/badge/Local_&_Cloud_LLMs-4338CA?style=flat-square" />
+  <img src="https://img.shields.io/badge/GUI_Automation-D97706?style=flat-square" />
   <img src="https://img.shields.io/badge/Speech_Recognition_(STT)-10B981?style=flat-square" />
   <img src="https://img.shields.io/badge/Text_to_Speech_(TTS)-047857?style=flat-square" />
-  <img src="https://img.shields.io/badge/Voice_Activity_Detection_(VAD)-065F46?style=flat-square" />
-  <img src="https://img.shields.io/badge/Librosa-FFA500?style=flat-square" />
-  <img src="https://img.shields.io/badge/SoundFile_&_NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/VAD_&_Audio_Processing-0D9488?style=flat-square" />
 </p>
 
-#### Currently Exploring
+---
+
+### <span style="color:#20BFA9;">Ongoing Learning</span>
+Concepts and technologies I am currently studying and actively exploring.
+
+- RAG (Retrieval-Augmented Generation)
+- LangChain
+- LangGraph
+- MCP (Model Context Protocol)
+
 <p>
   <img src="https://img.shields.io/badge/RAG-2563EB?style=for-the-badge&logo=databricks&logoColor=white" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
