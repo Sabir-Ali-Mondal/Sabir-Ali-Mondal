@@ -1,6 +1,6 @@
 &#x20;\<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:101B3D,50:263F78,100:6546A5&height=170&section=header&text=Sabir%20Ali%20Mondal&fontSize=42&fontColor=FFFFFF&fontAlignY=48&desc=Full-Stack%20Developer%20%7C%20Agentic%20AI%20Engineer&descSize=16&descAlignY=72&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&color=0:101B3D,50:263F78,100:6546A5\&height=170\&section=header\&text=Sabir%20Ali%20Mondal\&fontSize=42\&fontColor=FFFFFF\&fontAlignY=48\&desc=Full-Stack%20Developer%20%7C%20Agentic%20AI%20Engineer\&descSize=16\&descAlignY=72\&animation=fadeIn)" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:101B3D,50:263F78,100:6546A5&height=170&section=header&text=Sabir%20Ali%20Mondal&fontSize=42&fontColor=FFFFFF&fontAlignY=48&desc=Full-Stack%20Developer%20%7C%20Agentic%20AI%20Engineer&descSize=16&descAlignY=72&animation=fadeIn](https://capsule-render.vercel.app/api?type=rect\&color=0:101B3D,50:263F78,100:6546A5\&height=170\&section=header\&text=Sabir%20Ali%20Mondal\&fontSize=42\&fontColor=FFFFFF\&fontAlignY=48\&desc=Full-Stack%20Developer%20%7C%20Agentic%20AI%20Engineer\&descSize=16\&descAlignY=72\&animation=fadeIn)" width="100%" alt="Sabir Ali Mondal" />
 
 **Building modern web applications and intelligent AI systems.**
 
@@ -63,9 +63,7 @@ Official website for Cooch Behar Government Engineering College's annual technic
 
 **Role:** Main Development Contributor.
 
-\</td>
-\</tr>
-\</table>
+\</td> \</tr> \</table>
 
 ---
 
@@ -73,7 +71,9 @@ Official website for Cooch Behar Government Engineering College's annual technic
 
 Exploring intelligent agents, local LLMs, computer interaction and autonomous task execution.
 
-\<table> \<tr> \<td width="50%" valign="top">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
 \<h3>\<a href="[https://github.com/Sabir-Ali-Mondal/SAM-ScreenParser](https://github.com/Sabir-Ali-Mondal/SAM-ScreenParser)">SAM ScreenParser\</a>\</h3>
 
@@ -93,9 +93,7 @@ Local LLM-powered desktop agent that understands screen content and automates GU
 
 **Status:** Testing phase.
 
-\</td>
-\</tr>
-\</table>
+\</td> \</tr> \</table>
 
 ---
 
@@ -121,6 +119,6 @@ Local LLM-powered desktop agent that understands screen content and automates GU
 
 **Think about thinking.**
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:101B3D,50:263F78,100:6546A5&height=65&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:101B3D,50:263F78,100:6546A5\&height=65\&section=footer)" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:101B3D,50:263F78,100:6546A5&height=65&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:101B3D,50:263F78,100:6546A5\&height=65\&section=footer)" width="100%" alt="Footer" />
 
 \</div>
