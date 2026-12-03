@@ -176,8 +176,6 @@ Concepts and technologies I am currently studying and actively exploring.
 ## <span style="color:#5685FF;">GitHub Analytics</span>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Sabir-Ali-Mondal&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-  <br />
   <img src="https://streak-stats.demolab.com?user=Sabir-Ali-Mondal&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
 </div>
 
