@@ -59,6 +59,13 @@ Building complete applications, from frontend interfaces to backend services and
       <p><strong style="color:#5685FF;">Role:</strong> Main Development Contributor.</p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/Sabir-Ali-Mondal/NEETVIDYA"><span style="color:#5685FF;">NEETVIDYA</span></a></h3>
+      <p>Coaching and Examination Management Platform for a newly established tutoring institute.</p>
+      <p><a href="https://neetvidya.vercel.app/"><strong style="color:#20BFA9;">Live Demo: neetvidya.vercel.app</strong></a></p>
+    </td>
+  </tr>
 </table>
 
 ---
