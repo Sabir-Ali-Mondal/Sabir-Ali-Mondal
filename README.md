@@ -1,93 +1,130 @@
-# Sabir Ali Mondal [![Profile views](https://komarev.com/ghpvc/?username=Sabir-Ali-Mondal)](https://github.com/Sabir-Ali-Mondal)
+# Sabir Ali Mondal
 
+<div align="center">
 
-### Full Stack Developer | AI | Problem Solver | Innovative
+### Full-Stack Developer | Agentic AI Engineer
 
+Building modern web applications and intelligent AI systems.
 
-Hello! I'm **Sabir Ali Mondal**, from **India**. 4th-year CSE student with AI-powered, full-stack, low cost and innovative web projects.
+[Portfolio](https://sabirportfolio.ccbp.tech) · [GitHub](https://github.com/Sabir-Ali-Mondal) · [LinkedIn](https://www.linkedin.com/in/sabir-ali-mondal/)
 
----
-
-## Tech Stack
-
-| Category | Technologies |
-|--------|--------------|
-| Languages | C, Python, Java, JavaScript |
-| Frontend | React, HTML, CSS, Bootstrap, Tailwind CSS |
-| Backend | Node.js, Express *(worked with)*, SQLite, MongoDB |
-| AI & APIs | AI Integration, API Handling, Prompt Engineering |
-| Tools & Platforms | Git, GitHub, Google Colab *(worked with)*, Vercel *(worked with)*, AWS *(worked with)*, RPA *(worked with)* |
+</div>
 
 ---
 
-## Notable Projects (*Innovative*)
+## About Me
 
-### [Not Pi Vision](https://github.com/Sabir-Ali-Mondal/Not-Pi-Vision)
-Converting *Text AI* into **visual learning engine.** **My biggest time-consuming project yet.**
-A fast, lightweight, and engaging way to understand concepts visually without the need for heavy infrastructure.
-Built using **1100+ lines of JS function-based prompts** for intelligent control.
+I'm a **4th-year Computer Science Engineering student** from India, focused on two areas of software engineering:
 
-### [ChemFlow: A chemistry mechanism visualizer](https://github.com/Sabir-Ali-Mondal/Chemical-Reaction-Mechanism)
-An interactive, AI & frontend-powered app for visualizing **complex chemical reaction mechanisms**.
-Implemented function-based prompts to generate complex JSON with near-zero errors.
+- **Full-Stack Development:** Building complete web applications, backend systems, APIs and interactive digital experiences.
+- **Agentic AI Engineering:** Developing intelligent systems using LLMs, computer vision, speech technologies, tool integration and automation.
+
+I enjoy building practical, lightweight and cost-effective solutions that combine software engineering with AI.
+
+---
+
+## 01. Full-Stack Development
+
+Building complete applications, from frontend interfaces to backend services and interactive experiences.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [WBSL Bridge](https://github.com/Sabir-Ali-Mondal/WBSL-Bridge)
+
+Bidirectional sign language communication system for the Deaf community of West Bengal.
+
+- Continuous sign recognition
+- Bengali language generation
+- Speech and text integration
+- Unknown sign handling
+
+</td>
+<td width="50%" valign="top">
+
+### [ChemFlow](https://github.com/Sabir-Ali-Mondal/Chemical-Reaction-Mechanism)
+
+Interactive chemistry mechanism visualizer combining AI integration and frontend technologies to represent complex chemical reactions.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### [Video-Like](https://github.com/Sabir-Ali-Mondal/Video-Like)
-An Auto Video Creator that utilizes frontend web technologies and text-generating AI.
-It rejects hallucinated AI video in favor of scripted logic, outputting deterministic, **cinematic educational content**. It runs entirely inside **a single HTML file**.
+
+Deterministic educational video creator that transforms scripts into cinematic visual content using frontend technologies and AI-assisted generation.
+
+Runs entirely inside a single HTML file.
+
+</td>
+<td width="50%" valign="top">
+
+### [Esperanza 2K26](https://github.com/Sabir-Ali-Mondal/website-esperanza2k26)
+
+Official website for Cooch Behar Government Engineering College's annual technical extravaganza.
+
+**Role:** Main Development Contributor.
+
+</td>
+</tr>
+</table>
 
 ---
 
-### [Frontend AI (Bot)](https://github.com/Sabir-Ali-Mondal/Frontend-AI)
-Processes user queries, performs calculations, recalls and computes scientific formulas using pattern detection, and integrates API results from a soft-coded function database.
-**2.69 lakh+ verified Q&A pairs with 325+ real logic patterns**.
+## 02. Agentic AI Engineering
 
----
+Exploring intelligent agents, local LLMs, computer interaction and autonomous task execution.
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### [SAM ScreenParser](https://github.com/Sabir-Ali-Mondal/SAM-ScreenParser)
-CPU-friendly screen-to-JSON parser for AI desktop agents. Extracts pixel-perfect coordinates, OCR, UI semantics, cursor context, and structured screen state for reliable LLM-driven automation.
+
+CPU-friendly screen-to-JSON parser for AI desktop agents.
+
+- Screen understanding
+- OCR and UI semantics
+- Pixel-level coordinate extraction
+- Structured screen information
+
+</td>
+<td width="50%" valign="top">
 
 ### [Agent-Sam](https://github.com/Sabir-Ali-Mondal/Agent-Sam)
-Local LLM desktop agent that understands the screen and automates GUI tasks from telegram bot.
-- [ Testing Phase ]
 
-### [Self-Building-AI-Platform](https://github.com/Sabir-Ali-Mondal/Self-Building-AI-Platform)
-A unified AI platform that combines chatbot, agent builder, memory (RAG), and tool execution in one system. It can handle simple queries or complex multi-step tasks by planning workflows, splitting work, using tools/APIs, executing code, verifying results, and generating large structured outputs.
-- [ Currently under planning and development. ]
+Local LLM-powered desktop agent that understands screen content and automates GUI tasks through a Telegram bot.
 
-### [Colab Vision API Server](https://github.com/Sabir-Ali-Mondal/Colab-Vision-API-Server)
-Turn a free Google Colab GPU into an OpenAI-style AI server with a single script. It uses vLLM and a Cloudflare tunnel to run vision models, auto-installs dependencies, detects CPU/GPU/TPU, exposes a public API, and lets you send image and text requests from your local PC—no setup or local GPU needed.
+**Status:** Testing phase.
 
----
-
-### [React – Learning Repository](https://github.com/Sabir-Ali-Mondal/React)
-
-Learning **React** with mini-projects: **01basicreact, 01vitereact, 02counter, 03tailwindprops, 04bgChanger, customReact**.
-**Status:** Ongoing learning and practice.
-
-### [website-esperanza2k26](https://github.com/Sabir-Ali-Mondal/website-esperanza2k26)
-The official website for CGEC's annual technical extravaganza
-- Main development contributer
+</td>
+</tr>
+</table>
 
 ---
 
-### [MongoDB](https://github.com/Sabir-Ali-Mondal/MongoDB-codes)
+## 03. Technical Expertise
 
-Started with **NxTWave CCBP 4.0 (bonus course)** and completed **MongoDB Crash Course 2026 (with Handbook)** by CodeWithHarry — practical examples and exercises covering MongoDB fundamentals.
+**Full-Stack Development:** Frontend Engineering, Backend Development, REST APIs, Database Integration, 3D Web Visualization
 
----
+**LLM Applications:** LLM Integration, Local & Cloud Inference, Prompt Engineering, Reinforcement Learning, Model Optimization
 
-### [More projects](https://github.com/Sabir-Ali-Mondal?tab=repositories)
+**Machine Learning & Computer Vision:** Deep Learning, ONNX Inference, Sequential Recognition, Temporal Attention, Landmark Extraction, Facial Emotion Recognition
 
-- [GitHub Repositories](https://github.com/Sabir-Ali-Mondal?tab=repositories)
+**Speech & Audio AI:** Speech-to-Text (STT), Text-to-Speech (TTS), Voice Activity Detection (VAD), Speech Processing, Audio Processing
+
+**Currently Learning:** Retrieval-Augmented Generation (RAG), LangChain, LangGraph, Model Context Protocol (MCP)
 
 ---
 
 ## Connect
 
-- Portfolio: https://sabirportfolio.ccbp.tech  
-- GitHub: https://github.com/Sabir-Ali-Mondal  
-- LinkedIn: https://www.linkedin.com/in/sabir-ali-mondal/
+<div align="center">
 
----
+[Portfolio](https://sabirportfolio.ccbp.tech) · [GitHub](https://github.com/Sabir-Ali-Mondal) · [LinkedIn](https://www.linkedin.com/in/sabir-ali-mondal/)
 
 **Think about thinking.**
+
+</div>
